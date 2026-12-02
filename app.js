@@ -112,9 +112,10 @@ const cases = {
   industrial: {
     kicker: "TEMPORAL DATA · CAUSAL REASONING",
     title: "Industrial Failure Mechanism Discovery",
-    summary: "A B.Tech major research project, described in its repository as a four-month project by a team of six.",
+    summary: "A four-month B.Tech major research project completed by a six-member team.",
     problem: "Anomaly alerts and correlations can surface symptoms without explaining the sequence of events that led to a failure. This project investigates how heterogeneous temporal data can help rank competing mechanisms.",
     approach: "The documented pipeline normalizes sensor and operational data, mines change points and lead-lag patterns, builds an entity-event graph, scores candidate mechanisms using evidence and contradiction signals, then presents grounded reports through an API and dashboard.",
+    contribution: "The public GitHub history attributes the initial implementation commits to my account. Those commits add the FastAPI backend, React/TypeScript dashboard, temporal analysis, entity-event graph construction, mechanism discovery and ranking, benchmark/ablation tooling, and tests. This describes my committed work within the six-person team, not the team's full contribution.",
     tech: ["Python", "FastAPI", "React", "TypeScript", "PostgreSQL", "NetworkX"],
     repo: "https://github.com/Pratham-stack-coder/industrial-failure-mechanism-discovery"
   },
@@ -148,6 +149,9 @@ document.querySelectorAll(".case-open").forEach((button) => button.addEventListe
   document.querySelector("#case-summary").textContent = item.summary;
   document.querySelector("#case-problem").textContent = item.problem;
   document.querySelector("#case-approach").textContent = item.approach;
+  const contributionSection = document.querySelector("#case-contribution-section");
+  contributionSection.hidden = !item.contribution;
+  if (item.contribution) document.querySelector("#case-contribution").textContent = item.contribution;
   document.querySelector("#case-tech").replaceChildren(...item.tech.map((tech) => {
     const chip = document.createElement("span");
     chip.textContent = tech;

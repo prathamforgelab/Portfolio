@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">Pratham Gupta — AI / ML and cloud portfolio</title>
+  <desc id="description">A portfolio social card with Pratham Gupta's professional portrait and focus areas in applied AI, model evaluation, and cloud systems.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#d8d4c8" stroke-width="1"/>
+    </pattern>
+    <clipPath id="portrait-window"><rect x="775" y="40" width="370" height="550"/></clipPath>
+  </defs>
+  <rect width="1200" height="630" fill="#f4f1e8"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect x="34" y="30" width="1132" height="570" fill="none" stroke="#171713" stroke-width="3"/>
+  <rect x="62" y="58" width="42" height="42" fill="#d6ff00" stroke="#171713" stroke-width="2"/>
+  <text x="83" y="87" text-anchor="middle" fill="#171713" font-family="Arial,sans-serif" font-size="22" font-weight="800">P</text>
+  <text x="118" y="85" fill="#171713" font-family="monospace" font-size="14" font-weight="700" letter-spacing="1.5">PRATHAM FORGE LABS</text>
+  <text x="62" y="126" fill="#555349" font-family="monospace" font-size="12" letter-spacing="1.8">B.TECH · COMPUTER SCIENCE &amp; ARTIFICIAL INTELLIGENCE</text>
+
+  <text x="62" y="232" fill="#171713" font-family="Arial,sans-serif" font-size="86" font-weight="800" letter-spacing="-4">PRATHAM</text>
+  <text x="62" y="318" fill="#171713" font-family="Arial,sans-serif" font-size="86" font-weight="800" letter-spacing="-4">GUPTA</text>
+  <rect x="62" y="341" width="305" height="10" fill="#d6ff00"/>
+
+  <text x="62" y="401" fill="#171713" font-family="monospace" font-size="23" font-weight="700" letter-spacing="1.4">AI / ML ENGINEERING</text>
+  <text x="62" y="441" fill="#171713" font-family="Arial,sans-serif" font-size="19">Building practical AI systems through evaluation,</text>
+  <text x="62" y="469" fill="#171713" font-family="Arial,sans-serif" font-size="19">experimentation, and full-stack engineering.</text>
+
+  <g font-family="monospace" font-size="12" font-weight="700" fill="#171713">
+    <rect x="62" y="508" width="183" height="36" fill="#fffdf7" stroke="#171713" stroke-width="2"/>
+    <text x="75" y="531">LLM EVALUATION</text>
+    <rect x="257" y="508" width="137" height="36" fill="#fffdf7" stroke="#171713" stroke-width="2"/>
+    <text x="270" y="531">APPLIED AI</text>
+    <rect x="406" y="508" width="177" height="36" fill="#fffdf7" stroke="#171713" stroke-width="2"/>
+    <text x="419" y="531">CLOUD SYSTEMS</text>
+  </g>
+  <text x="62" y="579" fill="#171713" font-family="monospace" font-size="12" letter-spacing="1">PRATHAMFORGELAB.GITHUB.IO/PORTFOLIO</text>
+
+  <rect x="748" y="60" width="384" height="518" fill="#171713"/>
+  <rect x="736" y="48" width="384" height="518" fill="#d6ff00" stroke="#171713" stroke-width="3"/>
+  <circle cx="928" cy="283" r="165" fill="#f4f1e8" stroke="#171713" stroke-width="3"/>
+  <path d="M770 170C853 112 1006 121 1097 172" fill="none" stroke="#171713" stroke-width="4" stroke-dasharray="18 14"/>
+  <image href="pratham-gupta-professional.webp" x="720" y="52" width="430" height="500" preserveAspectRatio="xMidYMax meet" clip-path="url(#portrait-window)"/>
+  <text x="1080" y="554" text-anchor="end" fill="#171713" font-family="monospace" font-size="10" letter-spacing=".8">KANPUR · INDIA</text>
+</svg>
