@@ -71,6 +71,25 @@ if ("IntersectionObserver" in window) {
   revealItems.forEach((item) => item.classList.add("visible"));
 }
 
+const projectFilters = document.querySelectorAll(".project-filter");
+const projectCards = document.querySelectorAll(".project-card[data-categories]");
+const projectCount = document.querySelector(".project-count");
+projectFilters.forEach((filter) => filter.addEventListener("click", () => {
+  const category = filter.dataset.filter;
+  let visibleCount = 0;
+  projectFilters.forEach((button) => {
+    const active = button === filter;
+    button.classList.toggle("is-active", active);
+    button.setAttribute("aria-pressed", String(active));
+  });
+  projectCards.forEach((card) => {
+    const visible = category === "all" || card.dataset.categories.split(" ").includes(category);
+    card.hidden = !visible;
+    if (visible) visibleCount += 1;
+  });
+  projectCount.textContent = `${visibleCount} ${visibleCount === 1 ? "project" : "projects"}`;
+}));
+
 const cases = {
   greenmind: {
     kicker: "MULTI-CLOUD · DECISION SUPPORT",
