@@ -77,7 +77,7 @@ html[data-theme="dark"]html[data-theme="dark"]{--accent-ink:#102217}
 :root{--font-body:"Plus Jakarta Sans",Arial,sans-serif}
 .brand.brand{gap:0}
 .brand-name.brand-name{font:800 14px/1.1 var(--font-display);letter-spacing:-.45px}
-.brand-initial.brand-initial{color:var(--green)}
+.brand-initial.brand-initial{color:var(--ink)}
 .hero h1.hero h1{font-weight:700}
 .hero h1 em.hero h1 em{font-weight:600}
 .section-heading h2,.approach-section h2,.profile-copy h2.section-heading h2,.approach-section h2,.profile-copy h2{font-weight:700}
