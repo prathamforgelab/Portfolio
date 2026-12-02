@@ -213,3 +213,13 @@ body:before{display:none}
 .case-contribution{margin-top:16px;padding:15px;border:2px solid var(--ink);background:var(--paper-2)}
 .case-contribution h3{margin:0 0 7px;font:700 12px var(--font-display);text-transform:uppercase}
 .case-contribution p{margin:0;color:var(--ink);font-size:11px;line-height:1.7;overflow-wrap:anywhere}
+
+/* Keep grid tracks inside the viewport and stack before tablet headlines pinch. */
+.hero.hero{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);min-width:0}
+.hero-copy.hero-copy,.hero-art.hero-art{min-width:0;max-width:100%}
+@media(min-width:721px) and (max-width:1000px){
+  .hero.hero{grid-template-columns:minmax(0,1fr);align-items:start;gap:12px;min-height:0;padding-top:64px;padding-bottom:96px}
+  .hero-copy.hero-copy{max-width:720px;padding-bottom:0}
+  .hero h1.hero h1{font-size:clamp(54px,7vw,74px);letter-spacing:-3.8px}
+  .hero-art.hero-art{min-height:400px;transform:none}
+}
