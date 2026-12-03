@@ -344,3 +344,41 @@ body {
     text-align: left;
   }
 }
+
+/* Give the tools list enough size and contrast to scan on small screens. */
+.toolkit .toolkit-label {
+  display: block;
+  color: var(--ink);
+  font-size: 11px;
+  line-height: 1.4;
+  letter-spacing: .08em;
+}
+
+.toolkit > div:first-child p {
+  max-width: 32ch;
+  color: var(--ink);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.toolkit .toolkit-tags {
+  gap: 9px;
+}
+
+.toolkit .toolkit-tags span {
+  display: inline-flex;
+  min-height: 32px;
+  align-items: center;
+  padding: 7px 10px;
+  border: 1px solid var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+  font: 500 10px/1.25 var(--font-mono);
+}
+
+@media (max-width: 720px) {
+  .toolkit.toolkit {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+}
