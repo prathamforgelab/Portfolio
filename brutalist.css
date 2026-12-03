@@ -225,33 +225,122 @@ body:before{display:none}
 }
 
 /* Keep display text readable at narrow widths; the old tight tracking closed word gaps. */
-.hero h1.hero h1,
+/* Normalize the page box model and browser defaults before responsive layout rules. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+body {
+  width: 100%;
+  min-width: 320px;
+  margin: 0;
+  overflow-x: hidden;
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.65;
+  letter-spacing: 0;
+}
+
+.site-header {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Preserve word spaces in the oversized, all-caps display headings. */
+#top .hero-copy h1 {
+  letter-spacing: -.01em;
+}
+
+@media (min-width: 1001px) {
+  #top .hero-copy h1 {
+    font-size: clamp(46px, 4.2vw, 56px);
+  }
+}
+
 .section-heading h2,
 .approach-section h2,
 .profile-copy h2,
 .closing-inner h2 {
-  letter-spacing: -.055em;
+  letter-spacing: -.02em;
 }
 
 .project-content h3,
 .approach-card h3 {
-  letter-spacing: -.025em;
+  letter-spacing: 0;
 }
 
-/* Keep contact icons in a stable column and prevent long email text from pushing them down. */
-.profile-card .profile-links a.profile-links a {
+/* Keep contact icons in a fixed column beside their labels at phone widths. */
+.profile-card .profile-links a {
   display: grid;
   grid-template-columns: 32px minmax(0, 1fr) auto;
   align-items: center;
 }
 
-.profile-card .profile-links a.profile-links a > span:nth-child(2) {
+.profile-card .profile-links a > span:nth-child(2) {
   min-width: 0;
   overflow-wrap: anywhere;
 }
 
-.profile-card .profile-links a.profile-links a > i {
+.profile-card .profile-links a > i {
   justify-self: end;
   margin-left: 8px;
   white-space: nowrap;
+}
+
+.profile-card.profile-card {
+  background: var(--green);
+}
+
+.hero-actions .button-primary.button-primary,
+.closing-inner .button-primary {
+  color: #171713;
+}
+
+.closing-inner h2 {
+  color: #171713;
+}
+
+@media (max-width: 720px) {
+  .site-footer.site-footer {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 8px 14px;
+  }
+
+  .site-footer.site-footer > .brand {
+    grid-column: 1;
+    grid-row: 1;
+    white-space: nowrap;
+    overflow-wrap: normal;
+  }
+
+  .site-footer.site-footer > .back-top {
+    grid-column: 2;
+    grid-row: 1;
+    white-space: nowrap;
+  }
+
+  .site-footer.site-footer > p {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: auto;
+    margin: 0;
+  }
+
+  .site-footer.site-footer > small {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    justify-self: start;
+    text-align: left;
+  }
 }
