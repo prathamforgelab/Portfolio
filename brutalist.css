@@ -223,3 +223,35 @@ body:before{display:none}
   .hero h1.hero h1{font-size:clamp(54px,7vw,74px);letter-spacing:-3.8px}
   .hero-art.hero-art{min-height:400px;transform:none}
 }
+
+/* Keep display text readable at narrow widths; the old tight tracking closed word gaps. */
+.hero h1.hero h1,
+.section-heading h2,
+.approach-section h2,
+.profile-copy h2,
+.closing-inner h2 {
+  letter-spacing: -.055em;
+}
+
+.project-content h3,
+.approach-card h3 {
+  letter-spacing: -.025em;
+}
+
+/* Keep contact icons in a stable column and prevent long email text from pushing them down. */
+.profile-card .profile-links a.profile-links a {
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr) auto;
+  align-items: center;
+}
+
+.profile-card .profile-links a.profile-links a > span:nth-child(2) {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.profile-card .profile-links a.profile-links a > i {
+  justify-self: end;
+  margin-left: 8px;
+  white-space: nowrap;
+}
