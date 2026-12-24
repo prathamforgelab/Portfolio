@@ -189,7 +189,7 @@ button { font: inherit; }
 .more-build-card:hover { border-color: #687565; background-color: rgb(12 18 13 / 94%); }
 .more-build-visual { position: relative; display: block; overflow: hidden; aspect-ratio: 16 / 8.8; border-bottom: 1px solid #354037; background: #101711; }
 .more-build-visual::after { position: absolute; inset: 48% 0 0; background: linear-gradient(180deg, transparent, rgb(5 8 6 / 32%)); content: ""; pointer-events: none; }
-.more-build-visual img { width: 100%; height: 100%; object-fit: cover; transition: transform .55s cubic-bezier(.2,.65,.25,1); }
+.more-build-visual img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .55s cubic-bezier(.2,.65,.25,1); }
 .more-build-card:hover .more-build-visual img { transform: scale(1.035); }
 .more-build-copy { padding: 22px 23px 23px; }
 .more-build-copy .project-kicker { margin-bottom: 10px; }
