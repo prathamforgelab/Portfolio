@@ -178,6 +178,26 @@ button { font: inherit; }
 .project-links a, .case-open { padding: 0 0 5px; border: 0; border-bottom: 1px solid #555149; color: var(--ink); background: transparent; cursor: pointer; font-size: 10px; text-decoration: none; }
 .project-links a:hover, .case-open:hover { border-color: var(--accent); color: var(--accent); }
 
+.more-builds { margin-top: 108px; padding-top: 50px; border-top: 1px solid #343b34; }
+.more-builds-heading { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, .7fr); align-items: end; gap: 10px 38px; }
+.more-builds-heading .project-kicker { grid-column: 1 / -1; margin: 0; }
+.more-builds-heading h3 { margin: 0; font-family: var(--display); font-size: clamp(42px, 5vw, 64px); font-weight: 400; letter-spacing: -.04em; line-height: .98; }
+.more-builds-heading h3 em { color: #c6bdb1; font-weight: 400; }
+.more-builds-heading > p:last-child { max-width: 330px; margin: 0 0 5px; color: var(--muted); font-size: 12px; line-height: 1.8; }
+.more-build-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 34px; }
+.more-build-card { min-width: 0; overflow: hidden; border: 1px solid #354037; background: rgb(8 12 9 / 88%); transition: border-color .28s ease, background-color .28s ease; }
+.more-build-card:hover { border-color: #687565; background-color: rgb(12 18 13 / 94%); }
+.more-build-visual { position: relative; display: block; overflow: hidden; aspect-ratio: 16 / 8.8; border-bottom: 1px solid #354037; background: #101711; }
+.more-build-visual::after { position: absolute; inset: 48% 0 0; background: linear-gradient(180deg, transparent, rgb(5 8 6 / 32%)); content: ""; pointer-events: none; }
+.more-build-visual img { width: 100%; height: 100%; object-fit: cover; transition: transform .55s cubic-bezier(.2,.65,.25,1); }
+.more-build-card:hover .more-build-visual img { transform: scale(1.035); }
+.more-build-copy { padding: 22px 23px 23px; }
+.more-build-copy .project-kicker { margin-bottom: 10px; }
+.more-build-copy h4 { margin: 0 0 12px; font-family: var(--display); font-size: clamp(26px, 3vw, 37px); font-weight: 400; letter-spacing: -.03em; line-height: 1.03; }
+.more-build-copy > p:not(.project-kicker) { margin: 0; color: #bbb5ac; font-size: 12px; line-height: 1.75; }
+.more-build-copy .tag-row { margin-top: 16px; }
+.more-build-copy .project-links { margin-top: 18px; }
+
 .approach-section { padding-top: 128px; padding-bottom: 125px; }
 .approach-heading { display: flex; align-items: end; justify-content: space-between; gap: 35px; margin: 48px 0 34px; }
 .approach-heading h2 { font-size: clamp(50px, 6vw, 74px); }
@@ -434,6 +454,13 @@ html[data-motion="off"] .timeline article::before { opacity: 1; transform: none;
   .project-kicker { margin-bottom: 10px; font-size: 8px; }
   .project-links { gap: 11px 14px; margin-top: 18px; }
   .project-links a, .case-open { font-size: 9px; }
+  .more-builds { margin-top: 76px; padding-top: 34px; }
+  .more-builds-heading { grid-template-columns: 1fr; gap: 13px; }
+  .more-builds-heading h3 { font-size: clamp(40px, 10vw, 55px); }
+  .more-build-grid { grid-template-columns: 1fr; gap: 13px; margin-top: 22px; }
+  .more-build-copy { padding: 17px 15px 19px; }
+  .more-build-copy h4 { font-size: 29px; }
+  .more-build-copy > p:not(.project-kicker) { font-size: 12px; }
   .approach-section { padding-top: 84px; padding-bottom: 86px; }
   .approach-heading { align-items: flex-start; flex-direction: column; gap: 14px; margin: 35px 0 25px; }
   .approach-heading h2 { font-size: 48px; }

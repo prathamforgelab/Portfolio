@@ -427,6 +427,24 @@ const cases = {
     approach: "The prototype uses five gradient-boosted forecasting models trained on generated data, specialist agents coordinated with LangGraph, and non-destructive Digital Twin scenarios. The hosted app currently opens to sign-in; its demo mode uses synthetic telemetry. Live provider data requires configured credentials.",
     tech: ["FastAPI", "React", "LangGraph", "scikit-learn", "Docker"],
     repo: "https://github.com/prathamforgelab/GreenMind-AI"
+  },
+  multicloud: {
+    kicker: "CLOUD ARCHITECTURE · DECISION SUPPORT",
+    title: "Multi-Cloud Decision Engine",
+    summary: "A rule-based architecture comparison and review-artifact generator.",
+    problem: "Cloud architecture choices need to account for budget, security, region, and service availability together. The output should be explainable and safe to inspect.",
+    approach: "The tool checks requirements and compares single-provider or pairwise hybrid candidates, renders a shared topology in 2D and 3D, and generates allowlisted Terraform templates for review. Price data is illustrative demo input. It does not accept cloud credentials, execute imported source code, or deploy infrastructure.",
+    tech: ["Python", "FastAPI", "React", "TypeScript", "Terraform"],
+    repo: "https://github.com/prathamforgelab/Multi-Cloud-Decision-Engine"
+  },
+  catalogue: {
+    kicker: "PRODUCT DISCOVERY · WEB",
+    title: "Bihari Ji Traders Catalogue",
+    summary: "A responsive multi-brand product showcase with owner-managed catalogue records.",
+    problem: "Product information across cookware brands and categories needs a clear, consistent place to browse without implying live inventory or online checkout.",
+    approach: "The project uses Next.js, TypeScript, PostgreSQL, and Drizzle with owner-managed brand and product records. Its README documents 584 verified Hawkins product entries across seven categories. The scope is a product showcase: it has no stock or availability system, shopping cart, or checkout.",
+    tech: ["Next.js", "TypeScript", "PostgreSQL", "Drizzle", "Netlify"],
+    repo: "https://github.com/prathamforgelab/bihari-ji-traders-catalogue"
   }
 };
 
