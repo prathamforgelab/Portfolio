@@ -1,3 +1,5 @@
+<img align="right" width="160" src="assets/pratham-gupta-profile.jpg" alt="Professional portrait of Pratham Gupta" />
+
 # Pratham Gupta — Portfolio
 
 Responsive static portfolio for Pratham Gupta, a Computer Science and AI student at PSIT Kanpur.
@@ -8,7 +10,7 @@ Responsive static portfolio for Pratham Gupta, a Computer Science and AI student
 - LLM Evaluation Lab: repeatable JSONL validation, model evaluation, and statistical regression review. [Open the read-only preview](https://llm-evaluation-lab.vercel.app/).
 - GreenMind AI: an early-stage cloud operations prototype using synthetic telemetry and non-destructive scenario simulation. [Open the live sign-in page](https://green-mind-ai-ten.vercel.app/).
 
-The project cards use screenshots captured from the deployed apps. Payflow shows built-in sample rows, not real transactions; LLM Evaluation Lab rows are demo data. The general resume is an ATS-friendly, one-page PDF; project source and demos are linked from the page.
+The GreenMind, LLM Evaluation Lab, and Payflow cards use screenshots captured from the deployed apps. Payflow shows built-in sample rows, not real transactions; LLM Evaluation Lab rows are demo data. EchoPilot and the voice assistant are labeled concepts with illustrative visuals. The general resume is an ATS-friendly, one-page PDF; project source and demos are linked from the page.
 
 ## Run locally
 
