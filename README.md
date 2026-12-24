@@ -8,7 +8,7 @@ Responsive static portfolio for Pratham Gupta, a Computer Science and AI student
 - LLM Evaluation Lab: repeatable JSONL validation, model evaluation, and statistical regression review. [Open the read-only preview](https://llm-evaluation-lab.vercel.app/).
 - GreenMind AI: an early-stage cloud operations prototype using synthetic telemetry and non-destructive scenario simulation.
 
-The Payflow, GreenMind, and LLM Evaluation Lab card art is illustrative. It is not a screenshot of measured project data. The general resume is an ATS-friendly, one-page PDF; project source and demos are linked from the page.
+The Payflow card uses a real workbench screenshot with built-in sample rows, not real transactions. GreenMind and LLM Evaluation Lab card art is illustrative. The general resume is an ATS-friendly, one-page PDF; project source and demos are linked from the page.
 
 ## Run locally
 
