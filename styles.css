@@ -98,3 +98,7 @@ html[data-theme="dark"]html[data-theme="dark"]{--accent-ink:#102217}
   htmlhtml{scroll-behavior:auto}
   .reveal,.reveal.visible.reveal,.reveal.visible{opacity:1;transform:none}
 }
+
+
+/* Compact actions for the new payment reliability project. */
+.project-actions{display:flex;flex-wrap:wrap;gap:8px 15px;margin-top:11px}.project-actions .text-link{font-size:10px}

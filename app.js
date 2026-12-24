@@ -100,6 +100,15 @@ const cases = {
     tech: ["FastAPI", "React 18", "TypeScript", "scikit-learn", "LangGraph", "Docker"],
     repo: "https://github.com/Pratham-stack-coder/GreenMind-AI"
   },
+  payflow: {
+    kicker: "PAYMENT DATA · EVENT RELIABILITY",
+    title: "Payflow Reconciliation Lab",
+    summary: "A local-first CSV reconciliation workbench with a browser interface and a companion FastAPI service.",
+    problem: "Payment records can diverge across an internal ledger and a processor feed. Missing rows, status differences, and duplicate or late webhook events need to be visible and handled predictably.",
+    approach: "The hosted browser workbench imports ledger and processor CSV files, matches payment IDs, flags missing records and amount, currency, or status mismatches, filters exceptions, and exports a reconciliation CSV. CSV contents stay in browser local storage. The local FastAPI service adds SQLite persistence, HMAC-SHA256 verification for mock webhooks, duplicate-event handling, and stale-event protection. No payment provider is connected.",
+    tech: ["Python", "FastAPI", "SQLite", "HMAC-SHA256", "Vercel"],
+    repo: "https://github.com/prathamforgelab/payflow-reconciliation-lab"
+  },
   eval: {
     kicker: "LLMS · EVALUATION",
     title: "LLM Evaluation Lab",
@@ -108,16 +117,6 @@ const cases = {
     approach: "The repository includes dataset validation; exact-match, token-F1, schema, latency, and other evaluators; a Python SDK, CLI, REST API, and web UI; plus paired bootstrap confidence intervals for regression decisions.",
     tech: ["Python", "FastAPI", "React 19", "Vite", "SQLite", "Statistics"],
     repo: "https://github.com/prathamforgelab/LLM-Evaluation-Lab"
-  },
-  industrial: {
-    kicker: "TEMPORAL DATA · CAUSAL REASONING",
-    title: "Industrial Failure Mechanism Discovery",
-    summary: "A four-month B.Tech major research project completed by a six-member team.",
-    problem: "Anomaly alerts and correlations can surface symptoms without explaining the sequence of events that led to a failure. This project investigates how heterogeneous temporal data can help rank competing mechanisms.",
-    approach: "The documented pipeline normalizes sensor and operational data, mines change points and lead-lag patterns, builds an entity-event graph, scores candidate mechanisms using evidence and contradiction signals, then presents grounded reports through an API and dashboard.",
-    contribution: "The public GitHub history attributes the initial implementation commits to my account. Those commits add the FastAPI backend, React/TypeScript dashboard, temporal analysis, entity-event graph construction, mechanism discovery and ranking, benchmark/ablation tooling, and tests. This describes my committed work within the six-person team, not the team's full contribution.",
-    tech: ["Python", "FastAPI", "React", "TypeScript", "PostgreSQL", "NetworkX"],
-    repo: "https://github.com/Pratham-stack-coder/industrial-failure-mechanism-discovery"
   },
   echopilot: {
     kicker: "VOICE UI · PC COMPANION",
@@ -167,3 +166,4 @@ dialog.addEventListener("click", (event) => {
 });
 
 document.querySelector("#year").textContent = new Date().getFullYear();
+

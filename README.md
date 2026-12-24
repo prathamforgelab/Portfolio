@@ -1,21 +1,19 @@
 # Pratham Gupta — Portfolio
 
-A responsive, static portfolio for Pratham Gupta, built from verified public GitHub and LinkedIn details and user-provided profile materials.
+Responsive static portfolio for Pratham Gupta, a Computer Science and AI student at PSIT Kanpur.
+
+## Highlights
+
+- Payflow Reconciliation Workbench: local-first CSV matching for payment ledger and processor exports, plus a FastAPI and SQLite API service.
+- LLM Evaluation Lab: repeatable prompt and model evaluation tools.
+- GreenMind AI: an early-stage cloud operations prototype.
 
 ## Run locally
 
-Serve this directory with any static file server, then open the local address in a browser. There is no package installation or build step.
+Serve the repository root with any static file server. No package installation or build step is required.
 
-## Deploy with GitHub Pages
+## Deploy
 
-The workflow in `.github/workflows/pages.yml` deploys the repository root to GitHub Pages on every push to `main` and on manual runs. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**.
+The GitHub Actions workflow in `.github/workflows/pages.yml` publishes the repository root to GitHub Pages on pushes to `main`.
 
-## Notes
-
-- Project summaries link to their source repositories and avoid unverified performance claims.
-- Project cards open case-study summaries covering the question, approach, and verified technologies, with a direct link to each source repository.
-- The mobile menu closes with Escape or an outside click.
-- Scroll reveals are progressive enhancement, so the content remains visible when animation support is unavailable.
-- Open Graph metadata, a canonical URL, and an SVG favicon are included for sharing and browser tabs.
-- `assets/Pratham_Gupta_Resume.pdf` is the downloadable, text-based resume.
-- Education, selected certificates, contact links, and the profile portrait are based on details supplied by Pratham and the linked LinkedIn profile.
+The downloadable resume is `assets/Pratham_Gupta_Resume.pdf`. The Payflow walkthrough is `assets/payflow-reconciliation-demo.mp4`.
