@@ -6,7 +6,7 @@ Responsive static portfolio for Pratham Gupta, a Computer Science and AI student
 
 - Payflow Reconciliation Workbench: local-first CSV matching for payment ledger and processor exports, plus a FastAPI and SQLite API service.
 - LLM Evaluation Lab: repeatable JSONL validation, model evaluation, and statistical regression review. [Open the read-only preview](https://llm-evaluation-lab.vercel.app/).
-- GreenMind AI: an early-stage cloud operations prototype using synthetic telemetry and non-destructive scenario simulation.
+- GreenMind AI: an early-stage cloud operations prototype using synthetic telemetry and non-destructive scenario simulation. [Open the live sign-in page](https://green-mind-ai-ten.vercel.app/).
 
 The Payflow card uses a real workbench screenshot with built-in sample rows, not real transactions. GreenMind and LLM Evaluation Lab card art is illustrative. The general resume is an ATS-friendly, one-page PDF; project source and demos are linked from the page.
 

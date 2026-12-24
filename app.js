@@ -96,7 +96,7 @@ const cases = {
     title: "GreenMind AI",
     summary: "A multi-cloud green-operations decision-support prototype for monitoring, forecasting, recommendations, and non-destructive scenario exploration.",
     problem: "Cloud teams balance performance, cost, reliability, and carbon across providers. GreenMind AI frames these concerns together and makes each recommendation inspectable.",
-    approach: "The repository describes AWS, Azure, and GCP telemetry connectors; five-metric forecasting over synthetic data; five specialist agents with explicit conflict resolution; and a non-destructive digital twin. Live telemetry depends on credentials, estimated security and reliability posture is labeled, and live remediation is limited to confirmed AWS EC2 actions. The existing Vercel URL currently serves a sign-in shell; missing Supabase and API configuration prevent a functional hosted workspace.",
+    approach: "The repository describes AWS, Azure, and GCP telemetry connectors; five-metric forecasting over synthetic data; five specialist agents with explicit conflict resolution; and a non-destructive digital twin. Live telemetry depends on user-scoped credentials, estimated security and reliability posture is labeled, and live remediation is limited to confirmed AWS EC2 actions. The responsive hosted sign-in page and backend health endpoint are configured and reachable. The current backend health response reports no LLM provider configured, so provider-backed assistance is not verified.",
     tech: ["FastAPI", "React 18", "TypeScript", "scikit-learn", "LangGraph", "Docker"],
     repo: "https://github.com/prathamforgelab/GreenMind-AI"
   },
