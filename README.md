@@ -12,7 +12,7 @@ A responsive personal portfolio for Pratham Gupta, a B.Tech Computer Science and
 
 The site uses a high-contrast Bodoni Moda display face with DM Sans and DM Mono, a dark charcoal palette, warm paper tones, and restrained rust accents. A cutout portrait and custom dot field use lightweight canvas effects. The playground lets visitors switch between three field patterns, adjust distortion, and move the pointer over the field. Motion can be paused, and reduced-motion preferences are respected.
 
-Project cards pair editorial artwork with actual project screenshots. The credentials section does not invent certificates; verified entries can be added when their issuer records are available.
+Project cards pair editorial artwork with actual project screenshots. The credentials section lists the three Infosys Springboard certificates shown on Pratham’s LinkedIn profile and links to each LinkedIn record.
 
 ## Local preview
 

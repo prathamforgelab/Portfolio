@@ -209,21 +209,31 @@ button { font: inherit; }
 .timeline p { max-width: 330px; margin: 0; color: var(--muted); font-size: 11px; line-height: 1.7; }
 
 .credentials-section { padding-top: 110px; padding-bottom: 34px; }
-.credentials-card { position: relative; display: grid; grid-template-columns: 1fr minmax(245px, .72fr); gap: 28px 60px; min-height: 310px; margin-top: 42px; padding: clamp(25px, 5vw, 56px); overflow: hidden; border: 1px solid #3d3932; background: linear-gradient(118deg, #121210 0%, #171613 58%, #1e1b17 100%); }
+.credentials-card { position: relative; margin-top: 42px; padding: clamp(25px, 5vw, 56px); overflow: hidden; border: 1px solid #3d3932; background: linear-gradient(118deg, #121210 0%, #171613 58%, #1e1b17 100%); }
 .credentials-card::after { position: absolute; right: -80px; bottom: -175px; width: 410px; height: 410px; border: 1px solid rgb(212 122 89 / 18%); border-radius: 50%; box-shadow: 0 0 0 35px rgb(212 122 89 / 3%), 0 0 0 76px rgb(212 122 89 / 2%); content: ""; pointer-events: none; }
-.credential-mark { position: absolute; top: 28px; right: 31px; display: grid; width: 46px; height: 58px; place-items: center; border: 1px solid #5a5145; color: #cfc5b6; font-family: var(--display); font-size: 15px; font-style: italic; }
-.credential-mark::before, .credential-mark::after { position: absolute; right: 6px; bottom: 8px; left: 6px; height: 1px; background: #514b41; content: ""; }
-.credential-mark::after { bottom: 13px; right: 12px; left: 12px; }
-.credential-mark i { position: absolute; right: -1px; bottom: -9px; left: -1px; height: 1px; background: #b28764; }
-.credentials-copy { position: relative; z-index: 1; max-width: 545px; }
+.credentials-heading { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 28px; }
+.credentials-copy { max-width: 680px; }
 .credentials-copy .micro-label { margin: 0 0 14px; color: var(--accent); }
 .credentials-copy h2 { margin: 0; font-family: var(--display); font-size: clamp(43px, 5vw, 63px); font-weight: 400; letter-spacing: -.035em; line-height: .96; }
 .credentials-copy > p:not(.micro-label) { max-width: 500px; margin: 17px 0 0; color: var(--muted); font-size: 12px; line-height: 1.8; }
-.credentials-copy .underlined-link { margin-top: 19px; }
-.credentials-index { position: relative; z-index: 1; align-self: end; justify-self: end; min-width: 185px; padding: 17px 19px; border: 1px solid #464139; background: rgb(10 10 9 / 44%); }
+.credentials-index { position: relative; z-index: 1; min-width: 155px; padding: 13px 16px; border: 1px solid #464139; background: rgb(10 10 9 / 44%); }
 .credentials-index .micro-label, .credentials-index small { display: block; color: var(--quiet); font-family: var(--mono); font-size: 8px; letter-spacing: .1em; }
-.credentials-index strong { display: block; margin: 4px 0 -3px; color: #e0d5c5; font-family: var(--display); font-size: 49px; font-weight: 400; line-height: 1; }
+.credentials-index strong { display: block; margin: 4px 0 0; color: #e0d5c5; font-family: var(--display); font-size: 27px; font-weight: 400; line-height: 1.1; }
 .credentials-index small { letter-spacing: .04em; text-transform: lowercase; }
+.credential-list { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 36px; }
+.credential-item { display: flex; min-width: 0; min-height: 242px; flex-direction: column; padding: 17px 16px 14px; border: 1px solid #403d37; background: rgb(9 9 8 / 57%); transition: border-color .25s ease, transform .25s ease; }
+.credential-item:hover { transform: translateY(-3px); border-color: #74604e; }
+.credential-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; color: var(--quiet); font-family: var(--mono); font-size: 7px; letter-spacing: .1em; }
+.credential-number { color: var(--accent); font-size: 9px; }
+.credential-item h3 { margin: 24px 0 10px; font-family: var(--display); font-size: clamp(21px, 2vw, 28px); font-weight: 400; letter-spacing: -.02em; line-height: 1.05; }
+.credential-meta { margin: 0; color: var(--muted); font-size: 9px; line-height: 1.6; }
+.credential-meta span { padding-inline: 3px; color: var(--accent); }
+.credential-skills { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 13px; }
+.credential-skills span { padding: 4px 6px; border: 1px solid #3d3933; color: #bcb4a8; font-family: var(--mono); font-size: 7px; line-height: 1.3; }
+.credential-link { display: inline-flex; align-items: center; gap: 9px; align-self: flex-start; margin-top: auto; padding-top: 17px; color: var(--ink); font-size: 9px; text-decoration: none; }
+.credential-link span { color: var(--accent); transition: transform .22s ease; }
+.credential-link:hover { color: var(--accent); }
+.credential-link:hover span { transform: translate(2px, -2px); }
 
 .contact-section { padding-top: 112px; padding-bottom: 54px; }
 .contact-card { padding: 30px; border: 1px solid #403d37; background: radial-gradient(ellipse at 100% 0, #201d19, #11110f 55%); }
@@ -337,7 +347,8 @@ html[data-motion="off"] .timeline article::before { opacity: 1; transform: none;
   .contact-main { padding-inline: 10px; }
   .playground-layout { grid-template-columns: minmax(220px, .8fr) minmax(0, 1.2fr); gap: 35px; }
   .field-card { padding-inline: 15px; }
-  .credentials-card { gap: 28px; }
+  .credential-list { gap: 8px; }
+  .credential-item { padding-inline: 12px; }
 }
 @media (max-width: 680px) {
   .page-wrap { width: min(100% - 40px, 560px); }
@@ -428,13 +439,15 @@ html[data-motion="off"] .timeline article::before { opacity: 1; transform: none;
   .timeline article::before, .timeline article + article::before { top: 24px; left: 0; }
   .timeline h3 { margin: 8px 0 3px; font-size: 21px; }
   .credentials-section { padding-top: 82px; padding-bottom: 18px; }
-  .credentials-card { grid-template-columns: 1fr; gap: 24px; min-height: 0; margin-top: 30px; padding: 26px 21px 21px; }
-  .credential-mark { top: 18px; right: 18px; transform: scale(.8); transform-origin: top right; }
-  .credentials-copy { padding-top: 32px; }
+  .credentials-card { margin-top: 30px; padding: 26px 21px 21px; }
+  .credentials-heading { grid-template-columns: 1fr; gap: 20px; }
+  .credentials-index { min-width: 0; justify-self: start; padding: 10px 13px; }
   .credentials-copy h2 { font-size: clamp(43px, 11vw, 58px); }
   .credentials-copy > p:not(.micro-label) { max-width: 420px; font-size: 11px; }
-  .credentials-index { justify-self: start; min-width: 155px; padding: 12px 15px; }
-  .credentials-index strong { font-size: 39px; }
+  .credential-list { grid-template-columns: 1fr; gap: 9px; margin-top: 22px; }
+  .credential-item { min-height: 0; padding: 16px 15px 13px; }
+  .credential-item h3 { max-width: 360px; margin: 18px 0 8px; font-size: 27px; }
+  .credential-link { padding-top: 14px; }
   .contact-section { padding-top: 78px; padding-bottom: 25px; }
   .contact-card { padding: 20px 16px 14px; }
   .contact-main { align-items: flex-start; flex-direction: column; gap: 21px; padding: 42px 3px 37px; }
