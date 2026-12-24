@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#090909" />
+    <meta name="theme-color" content="#080b09" />
     <meta name="description" content="Pratham Gupta is a computer science and AI student building software, applied AI tools, and clear, useful systems." />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Pratham Gupta — Software, AI & Systems" />
@@ -12,7 +12,7 @@
     <meta property="og:image" content="https://prathamforgelab.github.io/Portfolio/assets/social-preview.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Pratham Gupta portfolio: software, applied AI, and selected projects" />
+    <meta property="og:image:alt" content="Pratham Gupta’s software and applied AI portfolio, with project illustrations on a dark forest backdrop" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Pratham Gupta — Software, AI & Systems" />
     <meta name="twitter:description" content="A personal portfolio featuring applied AI, software systems, and selected projects." />
@@ -23,8 +23,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=20261224-6" />
-    <script src="app.js?v=20261224-5" defer></script>
+    <link rel="stylesheet" href="styles.css?v=20261224-7" />
+    <script src="app.js?v=20261224-6" defer></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -41,6 +41,7 @@
     </script>
   </head>
   <body>
+    <div class="forest-backdrop" aria-hidden="true"></div>
     <div class="scroll-progress" aria-hidden="true"></div>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
@@ -48,8 +49,8 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
         <a href="#work">Work</a>
-        <a href="#playground">Playground</a>
         <a href="#about">About</a>
+        <a href="#playground">Playground</a>
         <a href="#journey">Journey</a>
         <a href="#credentials">Credentials</a>
       </nav>
@@ -94,7 +95,7 @@
       </section>
 
       <section class="facts-strip" aria-label="Current profile details">
-        <div class="page-wrap facts-grid">
+        <div class="page-wrap facts-grid" data-reveal>
           <div><span class="micro-label">STUDYING</span><strong>B.Tech · CS &amp; AI</strong><small>PSIT Kanpur</small></div>
           <div><span class="micro-label">FOCUS</span><strong>Applied AI · LLMs</strong><small>Evaluation and APIs</small></div>
           <div><span class="micro-label">TOOLKIT</span><strong>Python · FastAPI</strong><small>React · SQL · TypeScript</small></div>
@@ -119,8 +120,62 @@
         </div>
       </section>
 
+      <section class="work-section" id="work" aria-labelledby="work-title">
+        <div class="page-wrap">
+          <div class="section-marker"><span>02 / SELECTED WORK</span><span>BUILT, TESTED, AND PUT INTO THE WORLD</span></div>
+          <div class="work-heading" data-reveal>
+            <h2 id="work-title">Selected<br /><em>work.</em></h2>
+            <p>Model evaluation, payment data, and cloud operations. Open a preview or inspect the source, with demo limits called out.</p>
+          </div>
+
+          <div class="project-list">
+            <article class="project-case" data-categories="ai evaluation" data-reveal>
+              <a class="project-image project-image-evaluation" href="https://llm-evaluation-lab.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open the LLM Evaluation Lab public preview">
+                <span class="project-preview-frame"><img class="project-preview" src="assets/project-llm-concept.webp" alt="Concept illustration of two model output paths meeting at a comparison gauge" width="1672" height="941" loading="lazy" decoding="async" /></span>
+                <span class="image-note">PROJECT CONCEPT · ILLUSTRATION</span>
+              </a>
+              <div class="project-copy">
+                <p class="project-kicker">01 / AI QUALITY · EVALUATION</p>
+                <h3>LLM Evaluation Lab</h3>
+                <p>Validate JSONL and compare model outputs across match, schema, latency, and semantic checks. Paired bootstrap uses 2,000 resamples by default with 95% confidence intervals. The public preview uses sample data; full runs need the local API.</p>
+                <div class="tag-row"><span>Python</span><span>FastAPI</span><span>React</span><span>Statistics</span></div>
+                <div class="project-links"><a href="https://llm-evaluation-lab.vercel.app/" target="_blank" rel="noopener noreferrer">Open read-only preview ↗</a><a href="https://github.com/prathamforgelab/LLM-Evaluation-Lab" target="_blank" rel="noopener noreferrer">Source code ↗</a><button class="case-open" type="button" data-case="eval">Project notes ↗</button></div>
+              </div>
+            </article>
+
+            <article class="project-case project-case-reverse" data-categories="systems backend" data-reveal>
+              <a class="project-image project-image-payflow" href="https://payflow-reconciliation-lab.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Payflow Reconciliation Lab">
+                <span class="project-preview-frame"><img class="project-preview" src="assets/project-payflow-concept.webp" alt="Concept illustration of ledger tokens passing through a matching mechanism, with exceptions separated" width="1672" height="941" loading="lazy" decoding="async" /></span>
+                <span class="image-note">PROJECT CONCEPT · ILLUSTRATION</span>
+              </a>
+              <div class="project-copy">
+                <p class="project-kicker">02 / PAYMENT DATA · EVENT RELIABILITY</p>
+                <h3>Payflow Reconciliation Lab</h3>
+                <p>A browser workbench matches ledger and processor CSVs, flags missing or mismatched records, and exports review results. A companion FastAPI service checks signed mock webhooks and handles duplicates and stale events.</p>
+                <div class="tag-row"><span>Python</span><span>FastAPI</span><span>SQLite</span><span>Webhooks</span></div>
+                <div class="project-links"><a href="https://payflow-reconciliation-lab.vercel.app/" target="_blank" rel="noopener noreferrer">Open live app ↗</a><a href="https://github.com/prathamforgelab/payflow-reconciliation-lab" target="_blank" rel="noopener noreferrer">Source code ↗</a><a href="assets/payflow-reconciliation-demo.mp4" target="_blank" rel="noopener noreferrer">Walkthrough ↗</a><button class="case-open" type="button" data-case="payflow">Project notes ↗</button></div>
+              </div>
+            </article>
+
+            <article class="project-case" data-categories="ai cloud" data-reveal>
+              <a class="project-image project-image-dashboard" href="https://green-mind-ai-ten.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open GreenMind AI">
+                <span class="project-preview-frame"><img class="project-preview" src="assets/project-greenmind-concept.webp" alt="Concept illustration of cloud telemetry flowing through forecast models into a safe scenario simulation" width="1672" height="941" loading="lazy" decoding="async" /></span>
+                <span class="image-note">PROJECT CONCEPT · ILLUSTRATION</span>
+              </a>
+              <div class="project-copy">
+                <p class="project-kicker">03 / CLOUD OPERATIONS · PROTOTYPE</p>
+                <h3>GreenMind AI</h3>
+                <p>An early cloud-operations prototype with forecasts, specialist agents, and non-destructive scenarios. Its demo uses synthetic telemetry; connecting a cloud provider requires credentials.</p>
+                <div class="tag-row"><span>FastAPI</span><span>React</span><span>LangGraph</span><span>scikit-learn</span></div>
+                <div class="project-links"><a href="https://green-mind-ai-ten.vercel.app/" target="_blank" rel="noopener noreferrer">Open app ↗</a><a href="https://github.com/prathamforgelab/GreenMind-AI" target="_blank" rel="noopener noreferrer">Source code ↗</a><button class="case-open" type="button" data-case="greenmind">Project notes ↗</button></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <section class="playground-section page-wrap" id="playground" aria-labelledby="playground-title">
-        <div class="section-marker"><span>02 / PLAYGROUND</span><span>A SMALL STUDY IN SYSTEMS</span></div>
+        <div class="section-marker"><span>03 / PLAYGROUND</span><span>A SMALL STUDY IN SYSTEMS</span></div>
         <div class="playground-layout" data-reveal>
           <div class="playground-copy">
             <p class="micro-label">MOVE · SWITCH · EXPLORE</p>
@@ -139,63 +194,6 @@
             <div class="field-canvas-wrap"><canvas class="dot-field" aria-hidden="true"></canvas><span class="field-crosshair" aria-hidden="true">+</span></div>
             <div class="field-caption"><h3 id="field-copy-title">Start with a pattern.</h3><p id="field-copy-text">Small rules make a system easier to understand—and easier to change.</p></div>
             <div class="field-foot"><span>POINTER RESPONSIVE</span><span>CANVAS STUDY · 2D</span></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="work-section" id="work" aria-labelledby="work-title">
-        <div class="page-wrap">
-          <div class="section-marker"><span>03 / SELECTED WORK</span><span>BUILT, TESTED, AND PUT INTO THE WORLD</span></div>
-          <div class="work-heading" data-reveal>
-            <h2 id="work-title">What I’ve been<br /><em>building lately.</em></h2>
-            <p>Three projects across model evaluation, payment data, and cloud operations. Each one has a working demo or a source repo you can explore.</p>
-          </div>
-
-          <div class="project-list">
-            <article class="project-case" data-categories="ai evaluation" data-reveal>
-              <a class="project-image project-image-evaluation" href="https://llm-evaluation-lab.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open the LLM Evaluation Lab public preview">
-                <img class="project-art" src="assets/art-llm-evaluation.webp" alt="" aria-hidden="true" width="1440" height="810" loading="lazy" decoding="async" />
-                <span class="project-preview-frame"><img class="project-preview" src="assets/project-llm-evaluation.webp" alt="LLM Evaluation Lab preview with two completed evaluation runs labeled demo data" width="1680" height="945" loading="lazy" decoding="async" /></span>
-                <span class="image-note">PUBLIC PREVIEW · DEMO RUNS</span>
-              </a>
-              <div class="project-copy">
-                <p class="project-kicker">01 / AI QUALITY · EVALUATION</p>
-                <h3>LLM Evaluation Lab</h3>
-                <p>A toolkit for checking datasets and comparing model outputs, with evaluators, paired-bootstrap comparisons, a Python SDK, CLI, FastAPI service, and React interface.</p>
-                <div class="tag-row"><span>Python</span><span>FastAPI</span><span>React</span><span>Statistics</span></div>
-                <div class="project-links"><a href="https://llm-evaluation-lab.vercel.app/" target="_blank" rel="noopener noreferrer">Open read-only preview ↗</a><a href="https://github.com/prathamforgelab/LLM-Evaluation-Lab" target="_blank" rel="noopener noreferrer">Source code ↗</a><button class="case-open" type="button" data-case="eval">Project notes ↗</button></div>
-              </div>
-            </article>
-
-            <article class="project-case project-case-reverse" data-categories="systems backend" data-reveal>
-              <a class="project-image project-image-payflow" href="https://payflow-reconciliation-lab.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Payflow Reconciliation Lab">
-                <img class="project-art" src="assets/art-payflow.webp" alt="" aria-hidden="true" width="1440" height="810" loading="lazy" decoding="async" />
-                <span class="project-preview-frame"><img class="project-preview" src="assets/project-payflow.webp" alt="Payflow CSV workbench with built-in sample records and exceptions to review" width="1680" height="945" loading="lazy" decoding="async" /></span>
-                <span class="image-note">BUILT-IN SAMPLE ROWS</span>
-              </a>
-              <div class="project-copy">
-                <p class="project-kicker">02 / PAYMENT DATA · EVENT RELIABILITY</p>
-                <h3>Payflow Reconciliation Lab</h3>
-                <p>A browser-based CSV workbench for matching ledger and processor exports, reviewing exceptions, and exporting results. A companion FastAPI service handles signed mock webhooks.</p>
-                <div class="tag-row"><span>Python</span><span>FastAPI</span><span>SQLite</span><span>Webhooks</span></div>
-                <div class="project-links"><a href="https://payflow-reconciliation-lab.vercel.app/" target="_blank" rel="noopener noreferrer">Open live app ↗</a><a href="https://github.com/prathamforgelab/payflow-reconciliation-lab" target="_blank" rel="noopener noreferrer">Source code ↗</a><a href="assets/payflow-reconciliation-demo.mp4" target="_blank" rel="noopener noreferrer">Walkthrough ↗</a><button class="case-open" type="button" data-case="payflow">Project notes ↗</button></div>
-              </div>
-            </article>
-
-            <article class="project-case" data-categories="ai cloud" data-reveal>
-              <a class="project-image project-image-dashboard" href="https://green-mind-ai-ten.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open GreenMind AI">
-                <img class="project-art" src="assets/art-greenmind.webp" alt="" aria-hidden="true" width="1440" height="810" loading="lazy" decoding="async" />
-                <span class="project-preview-frame"><img class="project-preview" src="assets/project-greenmind-live-dashboard.png" alt="GreenMind AI dashboard with its synthetic demo mode indicator visible" width="909" height="455" loading="lazy" decoding="async" /></span>
-                <span class="image-note">SIGNED-IN DASHBOARD · SYNTHETIC DEMO DATA</span>
-              </a>
-              <div class="project-copy">
-                <p class="project-kicker">03 / CLOUD OPERATIONS · PROTOTYPE</p>
-                <h3>GreenMind AI</h3>
-                <p>An early cloud-operations prototype exploring telemetry forecasts, recommendations, and non-destructive scenarios. The hosted dashboard view uses synthetic demo data.</p>
-                <div class="tag-row"><span>FastAPI</span><span>React</span><span>LangGraph</span><span>scikit-learn</span></div>
-                <div class="project-links"><a href="https://green-mind-ai-ten.vercel.app/" target="_blank" rel="noopener noreferrer">Open app ↗</a><a href="https://github.com/prathamforgelab/GreenMind-AI" target="_blank" rel="noopener noreferrer">Source code ↗</a><button class="case-open" type="button" data-case="greenmind">Project notes ↗</button></div>
-              </div>
-            </article>
           </div>
         </div>
       </section>
@@ -268,6 +266,7 @@
     <footer class="site-footer page-wrap"><a class="brand" href="#top">Pratham Gupta</a><p>© <span id="year"></span> Pratham Gupta</p><a href="#top">Back to top ↑</a></footer>
 
     <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="true" aria-label="Pause page motion"><span aria-hidden="true">Ⅱ</span> Motion on</button>
+    <div class="custom-cursor" aria-hidden="true"><span></span><i></i></div>
 
     <dialog class="case-dialog" id="case-dialog" aria-labelledby="case-title">
       <div class="dialog-top"><p class="micro-label">PROJECT NOTES</p><button type="button" class="dialog-close" aria-label="Close project notes">×</button></div>

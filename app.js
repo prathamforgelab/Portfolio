@@ -8,6 +8,7 @@ const portraitCanvas = heroPortrait?.querySelector(".portrait-particles");
 const scrollProgress = document.querySelector(".scroll-progress");
 let setPortraitMotion = () => {};
 let setPlaygroundMotion = () => {};
+let setCustomCursor = () => {};
 
 function closeMenu() {
   if (!menuButton || !nav) return;
@@ -44,6 +45,7 @@ try {
 function updateMotionControl() {
   root.dataset.motion = motionEnabled ? "on" : "off";
   setPortraitMotion(motionEnabled);
+  setCustomCursor(motionEnabled);
   if (!motionToggle) return;
   motionToggle.setAttribute("aria-pressed", String(motionEnabled));
   motionToggle.setAttribute("aria-label", motionEnabled ? "Pause page motion" : "Play page motion");
@@ -58,6 +60,40 @@ motionToggle?.addEventListener("click", () => {
   try { localStorage.setItem("pratham-portfolio-motion", motionEnabled ? "on" : "off"); } catch (_) { /* no-op */ }
 });
 
+const customCursor = document.querySelector(".custom-cursor");
+const supportsCustomCursor = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+let cursorFrame = 0;
+let cursorX = 0;
+let cursorY = 0;
+setCustomCursor = (enabled) => {
+  const active = enabled && supportsCustomCursor;
+  root.dataset.customCursor = active ? "on" : "off";
+  if (!active) customCursor?.classList.remove("is-visible", "is-hovering", "is-pressed");
+};
+if (customCursor && supportsCustomCursor) {
+  document.addEventListener("pointermove", (event) => {
+    if (event.pointerType !== "mouse" || root.dataset.customCursor !== "on") return;
+    cursorX = event.clientX;
+    cursorY = event.clientY;
+    if (cursorFrame) return;
+    cursorFrame = requestAnimationFrame(() => {
+      customCursor.style.transform = `translate3d(${cursorX}px, ${cursorY}px, 0) translate(-50%, -50%)`;
+      customCursor.classList.add("is-visible");
+      cursorFrame = 0;
+    });
+  }, { passive: true });
+  document.addEventListener("pointerover", (event) => {
+    if (event.pointerType && event.pointerType !== "mouse") return;
+    customCursor.classList.toggle("is-hovering", Boolean(event.target.closest("a, button, [role='button']")));
+  }, { passive: true });
+  document.addEventListener("pointerdown", (event) => {
+    if (event.pointerType === "mouse") customCursor.classList.add("is-pressed");
+  }, { passive: true });
+  document.addEventListener("pointerup", () => customCursor.classList.remove("is-pressed"), { passive: true });
+  document.documentElement.addEventListener("pointerleave", () => customCursor.classList.remove("is-visible"));
+}
+setCustomCursor(motionEnabled);
+
 let portraitFrame = 0;
 let portraitParticles = [];
 let portraitContext = null;
@@ -66,7 +102,7 @@ let portraitSize = { width: 0, height: 0, ratio: 1 };
 function clearPortraitParticles() {
   if (portraitFrame) cancelAnimationFrame(portraitFrame);
   portraitFrame = 0;
-  heroPortrait?.classList.remove("is-particles");
+  heroPortrait?.classList.remove("is-particles", "is-settled");
   if (portraitContext && portraitCanvas) {
     portraitContext.clearRect(0, 0, portraitCanvas.width, portraitCanvas.height);
   }
@@ -135,6 +171,7 @@ async function startPortraitParticles() {
   if (!motionEnabled || !portraitImage.naturalWidth) return;
   portraitParticles = createPortraitParticles() || [];
   if (!portraitParticles.length) return;
+  heroPortrait.classList.remove("is-settled");
   heroPortrait.classList.add("is-particles");
 
   const duration = 1480;
@@ -162,6 +199,7 @@ async function startPortraitParticles() {
       portraitFrame = requestAnimationFrame(frame);
     } else {
       portraitFrame = 0;
+      heroPortrait.classList.add("is-settled");
     }
   };
   portraitFrame = requestAnimationFrame(frame);
@@ -368,7 +406,7 @@ const cases = {
     title: "LLM Evaluation Lab",
     summary: "A toolkit for repeatable prompt and model comparisons, with layered evaluators and statistical checks.",
     problem: "A small set of examples can make a change look better or worse by chance. I wanted a way to validate inputs, run comparable evaluations, and inspect the results in one workflow.",
-    approach: "The project includes JSONL validation, a Python SDK, CLI, FastAPI service, and React UI. Evaluators cover exact match, token F1, schema checks, latency, and related measures. Paired-bootstrap comparisons are included for regression decisions. The public preview uses clearly labeled demo runs; full backend-backed evaluation is available in the source project.",
+    approach: "The project includes JSONL validation, a Python SDK, CLI, FastAPI service, and React UI. Evaluators cover exact match, normalized exact match, token F1, schema, latency, semantic, and LLM-as-judge checks. Paired bootstrap uses 2,000 resamples by default with 95% confidence intervals. The public browser preview uses sample data; full evaluation runs require the local API service.",
     tech: ["Python", "FastAPI", "React", "SQLite", "Paired bootstrap"],
     repo: "https://github.com/prathamforgelab/LLM-Evaluation-Lab"
   },
@@ -386,7 +424,7 @@ const cases = {
     title: "GreenMind AI",
     summary: "An early cloud-operations prototype for telemetry, forecasts, recommendations, and scenario exploration.",
     problem: "Cloud decisions involve trade-offs across cost, performance, reliability, and carbon. The prototype brings those signals into one place and makes demo assumptions visible.",
-    approach: "The repository describes provider connectors, five metric forecasts trained on generated data, specialist LangGraph agents, explainable recommendations, and non-destructive scenario simulations. The hosted app currently opens to sign-in. Its dashboard screenshot shows synthetic demo telemetry, live provider data needs user credentials, and the current service reports no LLM provider configured.",
+    approach: "The prototype uses five gradient-boosted forecasting models trained on generated data, specialist agents coordinated with LangGraph, and non-destructive Digital Twin scenarios. The hosted app currently opens to sign-in; its demo mode uses synthetic telemetry. Live provider data requires configured credentials.",
     tech: ["FastAPI", "React", "LangGraph", "scikit-learn", "Docker"],
     repo: "https://github.com/prathamforgelab/GreenMind-AI"
   }
