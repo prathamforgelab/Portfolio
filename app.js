@@ -114,7 +114,7 @@ const cases = {
     title: "LLM Evaluation Lab",
     summary: "A reproducible toolkit for comparing prompt and model changes with a layered evaluator pipeline and statistical regression checks.",
     problem: "Small, manually inspected samples can make a model change look better or worse by chance. The lab turns evaluation into a repeatable experiment with explicit measurements.",
-    approach: "The repository includes dataset validation; exact-match, token-F1, schema, latency, and other evaluators; a Python SDK, CLI, REST API, and web UI; plus paired bootstrap confidence intervals for regression decisions.",
+    approach: "The repository includes dataset validation; exact-match, token-F1, schema, latency, and other evaluators; a Python SDK, CLI, REST API, and web UI; plus paired bootstrap confidence intervals for regression decisions. The public Vercel preview is read-only, with clearly labeled sample data and browser-only JSONL validation; full evaluation runs need the local API.",
     tech: ["Python", "FastAPI", "React 19", "Vite", "SQLite", "Statistics"],
     repo: "https://github.com/prathamforgelab/LLM-Evaluation-Lab"
   },
