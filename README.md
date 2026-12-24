@@ -1,16 +1,16 @@
-<img align="right" width="160" src="assets/pratham-gupta-profile.jpg" alt="Professional portrait of Pratham Gupta" />
-
 # Pratham Gupta — Portfolio
 
-Responsive static portfolio for Pratham Gupta, a Computer Science and AI student at PSIT Kanpur.
+Responsive static portfolio for Pratham Gupta, a third-year Computer Science and AI student at PSIT Kanpur, seeking Applied AI / LLM and Python backend internships.
 
-## Highlights
+## Selected projects
 
-- Payflow Reconciliation Workbench: local-first CSV matching for payment ledger and processor exports, plus a FastAPI and SQLite API service.
-- LLM Evaluation Lab: repeatable JSONL validation, model evaluation, and statistical regression review. [Open the read-only preview](https://llm-evaluation-lab.vercel.app/).
-- GreenMind AI: an early-stage cloud operations prototype using synthetic telemetry and non-destructive scenario simulation. [Open the live sign-in page](https://green-mind-ai-ten.vercel.app/).
+- **LLM Evaluation Lab:** JSONL validation, evaluators, paired-bootstrap comparisons, a Python SDK, CLI, FastAPI service, and React interface. The public preview uses clearly labeled demo runs.
+- **Payflow Reconciliation Lab:** browser-based CSV reconciliation with a companion FastAPI service for signed mock webhooks. The project screenshot uses built-in sample rows; imported CSV files stay in the visitor's browser.
+- **GreenMind AI:** early cloud-operations prototype for telemetry, forecasts, recommendations, and non-destructive scenarios. The portfolio screenshot was captured from the signed-in dashboard in synthetic demo mode. The hosted app requires sign-in and provider credentials for live telemetry.
 
-The GreenMind, LLM Evaluation Lab, and Payflow cards use screenshots captured from the deployed apps. Payflow shows built-in sample rows, not real transactions; LLM Evaluation Lab rows are demo data. EchoPilot and the voice assistant are labeled concepts with illustrative visuals. The general resume is an ATS-friendly, one-page PDF; project source and demos are linked from the page.
+## Design
+
+The site uses a restrained black, cream, and rust palette; editorial typography; direct internship details; and screenshots from the actual project interfaces. Older concept-art projects are not part of the selected-work section.
 
 ## Run locally
 
