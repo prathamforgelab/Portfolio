@@ -96,9 +96,9 @@ const cases = {
     title: "GreenMind AI",
     summary: "A multi-cloud green-operations decision-support prototype for monitoring, forecasting, recommendations, and non-destructive scenario exploration.",
     problem: "Cloud teams balance performance, cost, reliability, and carbon across providers. GreenMind AI frames these concerns together and makes each recommendation inspectable.",
-    approach: "The repository describes AWS, Azure, and GCP telemetry connectors; five-metric forecasting; five specialist agents with explicit conflict resolution; and a non-destructive digital twin. Demo and estimated data are labeled, and live remediations are not implemented.",
+    approach: "The repository describes AWS, Azure, and GCP telemetry connectors; five-metric forecasting over synthetic data; five specialist agents with explicit conflict resolution; and a non-destructive digital twin. Live telemetry depends on credentials, estimated security and reliability posture is labeled, and live remediation is limited to confirmed AWS EC2 actions. The linked hosted frontend is public; direct deployment URLs may require Vercel sign-in.",
     tech: ["FastAPI", "React 18", "TypeScript", "scikit-learn", "LangGraph", "Docker"],
-    repo: "https://github.com/Pratham-stack-coder/GreenMind-AI"
+    repo: "https://github.com/prathamforgelab/GreenMind-AI"
   },
   payflow: {
     kicker: "PAYMENT DATA · EVENT RELIABILITY",

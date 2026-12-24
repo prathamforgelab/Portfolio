@@ -5,8 +5,10 @@ Responsive static portfolio for Pratham Gupta, a Computer Science and AI student
 ## Highlights
 
 - Payflow Reconciliation Workbench: local-first CSV matching for payment ledger and processor exports, plus a FastAPI and SQLite API service.
-- LLM Evaluation Lab: repeatable prompt and model evaluation tools.
-- GreenMind AI: an early-stage cloud operations prototype.
+- LLM Evaluation Lab: repeatable JSONL validation, model evaluation, and statistical regression review.
+- GreenMind AI: an early-stage cloud operations prototype using synthetic telemetry and non-destructive scenario simulation.
+
+The Payflow and GreenMind card art is illustrative. It is not a screenshot of measured project data. The general resume is an ATS-friendly, one-page PDF; project source and demos are linked from the page.
 
 ## Run locally
 
@@ -16,4 +18,4 @@ Serve the repository root with any static file server. No package installation o
 
 The GitHub Actions workflow in `.github/workflows/pages.yml` publishes the repository root to GitHub Pages on pushes to `main`.
 
-The downloadable resume is `assets/Pratham_Gupta_Resume.pdf`. The Payflow walkthrough is `assets/payflow-reconciliation-demo.mp4`.
+The downloadable resume is `assets/Pratham_Gupta_General_Software_AI_Resume.pdf`. The Payflow walkthrough is `assets/payflow-reconciliation-demo.mp4`.
