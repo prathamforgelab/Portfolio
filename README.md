@@ -1,23 +1,21 @@
 # Pratham Gupta — Portfolio
 
-Responsive static portfolio for Pratham Gupta, a third-year Computer Science and AI student at PSIT Kanpur, seeking Applied AI / LLM and Python backend internships.
+A responsive portfolio for a B.Tech Computer Science and AI student at PSIT Kanpur. It introduces current internship interests, selected projects, and a short education timeline.
 
 ## Selected projects
 
-- **LLM Evaluation Lab:** JSONL validation, evaluators, paired-bootstrap comparisons, a Python SDK, CLI, FastAPI service, and React interface. The public preview uses clearly labeled demo runs.
-- **Payflow Reconciliation Lab:** browser-based CSV reconciliation with a companion FastAPI service for signed mock webhooks. The project screenshot uses built-in sample rows; imported CSV files stay in the visitor's browser.
-- **GreenMind AI:** early cloud-operations prototype for telemetry, forecasts, recommendations, and non-destructive scenarios. The portfolio screenshot was captured from the signed-in dashboard in synthetic demo mode. The hosted app requires sign-in and provider credentials for live telemetry.
+- **LLM Evaluation Lab:** dataset checks, model evaluators, paired-bootstrap comparisons, a Python SDK, CLI, FastAPI service, and React interface. The public preview uses labeled demo runs.
+- **Payflow Reconciliation Lab:** local-first CSV matching and exception review, plus a companion API for signed mock webhooks. The screenshot uses built-in sample rows.
+- **GreenMind AI:** an early cloud-operations prototype. The dashboard image is from the signed-in app in synthetic demo mode; live telemetry needs provider credentials.
 
 ## Design
 
-The site uses a restrained black, cream, and rust palette; editorial typography; direct internship details; and screenshots from the actual project interfaces. Older concept-art projects are not part of the selected-work section.
+The site uses a portrait-led hero, a rounded navigation bar, large serif headings, dark surfaces, warm neutral text, and restrained rust accents. Sections reveal as visitors scroll. The portrait moves slightly with the page, and a motion control can pause the effects. Each project card pairs custom editorial artwork with a real screenshot from the project, so the artwork sets the mood while the screenshot shows the actual application.
 
 ## Run locally
 
-Serve the repository root with any static file server. No package installation or build step is required.
+Serve this directory with any static HTTP server, for example:
 
-## Deploy
-
-The GitHub Actions workflow in `.github/workflows/pages.yml` publishes the repository root to GitHub Pages on pushes to `main`.
-
-The downloadable resume is `assets/Pratham_Gupta_General_Software_AI_Resume.pdf`. The Payflow walkthrough is `assets/payflow-reconciliation-demo.mp4`.
+```sh
+python3 -m http.server 8000
+```

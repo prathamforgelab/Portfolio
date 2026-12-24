@@ -1,27 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
-  <title id="title">Pratham Gupta — Applied AI and Python Backend</title>
-  <desc id="description">A dark editorial portfolio card with real project dashboard screenshots for LLM evaluation, Payflow reconciliation, and GreenMind AI.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <defs>
-    <clipPath id="screen-one"><rect x="695" y="91" width="455" height="210" rx="3"/></clipPath>
-    <clipPath id="screen-two"><rect x="760" y="338" width="230" height="190" rx="3"/></clipPath>
-    <clipPath id="screen-three"><rect x="1007" y="338" width="185" height="190" rx="3"/></clipPath>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d1b18"/>
+      <stop offset="1" stop-color="#090909"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0b0a" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0b0b0a" stop-opacity=".38"/>
+    </linearGradient>
+    <clipPath id="clipA"><rect x="660" y="72" width="480" height="278" rx="10"/></clipPath>
+    <clipPath id="clipB"><rect x="720" y="360" width="290" height="200" rx="10"/></clipPath>
+    <clipPath id="clipC"><rect x="1004" y="385" width="136" height="175" rx="10"/></clipPath>
   </defs>
-  <rect width="1200" height="630" fill="#121212"/>
-  <path d="M50 51H1150M50 578H1150" stroke="#383734" stroke-width="1"/>
-  <circle cx="65" cy="79" r="4" fill="#bf5b46"/>
-  <text x="81" y="84" fill="#c2c0ba" font-family="monospace" font-size="13" letter-spacing="2">PRATHAM GUPTA · B.TECH CSE &amp; AI · PSIT KANPUR</text>
-  <text x="56" y="217" fill="#f5f4f0" font-family="Georgia,serif" font-size="77" letter-spacing="-3">Applied AI</text>
-  <text x="56" y="298" fill="#c9c5bd" font-family="Georgia,serif" font-size="77" font-style="italic" letter-spacing="-3">&amp; backend</text>
-  <text x="60" y="360" fill="#d0cec8" font-family="Arial,sans-serif" font-size="22">Python services, LLM evaluation,</text>
-  <text x="60" y="394" fill="#d0cec8" font-family="Arial,sans-serif" font-size="22">and tools for reliable data workflows.</text>
-  <rect x="60" y="445" width="5" height="52" fill="#bf5b46"/>
-  <text x="82" y="465" fill="#aaa79f" font-family="monospace" font-size="13" letter-spacing="1.2">SELECTED WORK</text>
-  <text x="82" y="489" fill="#f5f4f0" font-family="Arial,sans-serif" font-size="15">LLM Evaluation Lab · Payflow · GreenMind AI</text>
-  <rect x="681" y="77" width="480" height="238" rx="7" fill="#2b2a28" stroke="#6b6963" stroke-width="1"/>
-  <image href="project-llm-evaluation.webp" x="695" y="91" width="455" height="210" preserveAspectRatio="xMidYMid slice" clip-path="url(#screen-one)"/>
-  <rect x="744" y="322" width="250" height="218" rx="7" fill="#2b2a28" stroke="#6b6963" stroke-width="1"/>
-  <image href="project-payflow.webp" x="760" y="338" width="230" height="190" preserveAspectRatio="xMidYMid slice" clip-path="url(#screen-two)"/>
-  <rect x="991" y="322" width="217" height="218" rx="7" fill="#2b2a28" stroke="#6b6963" stroke-width="1"/>
-  <image href="project-greenmind.webp" x="1007" y="338" width="185" height="190" preserveAspectRatio="xMidYMid slice" clip-path="url(#screen-three)"/>
-  <text x="1150" y="566" text-anchor="end" fill="#aaa79f" font-family="monospace" font-size="11" letter-spacing="1">KANPUR · INDIA</text>
+  <rect width="1200" height="630" fill="url(#wash)"/>
+  <rect x="40" y="36" width="1120" height="558" rx="22" fill="none" stroke="#3b3832"/>
+  <rect x="68" y="66" width="1064" height="44" rx="22" fill="#11110f" stroke="#46423b"/>
+  <text x="92" y="94" fill="#f1eadd" font-family="Georgia,serif" font-size="20">Pratham Gupta</text>
+  <text x="796" y="92" fill="#b6afa4" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">WORK     ABOUT     JOURNEY</text>
+  <rect x="990" y="73" width="124" height="30" rx="15" fill="#211f1b" stroke="#514b42"/>
+  <text x="1010" y="93" fill="#e9e0d2" font-family="Arial,sans-serif" font-size="11">Let’s talk ↗</text>
+  <circle cx="92" cy="157" r="4" fill="#d47a59"/>
+  <text x="108" y="161" fill="#c4bdb2" font-family="monospace" font-size="11" letter-spacing="2">APPLIED AI · PYTHON BACKEND</text>
+  <text x="84" y="264" fill="#f1eadd" font-family="Georgia,serif" font-size="80">Pratham</text>
+  <text x="84" y="338" fill="#d1c7b8" font-family="Georgia,serif" font-style="italic" font-size="80">Gupta</text>
+  <text x="88" y="391" fill="#c5beb4" font-family="Arial,sans-serif" font-size="19">Python backends and applied AI tools,</text>
+  <text x="88" y="418" fill="#c5beb4" font-family="Arial,sans-serif" font-size="19">built to make systems easier to inspect.</text>
+  <rect x="88" y="459" width="4" height="66" fill="#d47a59"/>
+  <text x="108" y="483" fill="#8f897e" font-family="monospace" font-size="10" letter-spacing="2">SELECTED WORK</text>
+  <text x="108" y="510" fill="#e8dfd1" font-family="Arial,sans-serif" font-size="15">LLM Evaluation · Payflow · GreenMind AI</text>
+  <rect x="660" y="72" width="480" height="278" rx="10" fill="#151513" stroke="#514d46"/>
+  <image href="project-llm-evaluation.webp" x="660" y="72" width="480" height="278" preserveAspectRatio="xMidYMid slice" clip-path="url(#clipA)"/>
+  <rect x="660" y="72" width="480" height="278" rx="10" fill="url(#fade)"/>
+  <rect x="720" y="360" width="290" height="200" rx="10" fill="#171715" stroke="#514d46"/>
+  <image href="project-payflow.webp" x="720" y="360" width="290" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#clipB)"/>
+  <rect x="1004" y="385" width="136" height="175" rx="10" fill="#151513" stroke="#514d46"/>
+  <image href="project-greenmind-live-dashboard.png" x="1004" y="385" width="136" height="175" preserveAspectRatio="xMidYMid slice" clip-path="url(#clipC)"/>
+  <text x="1038" y="575" fill="#837d72" font-family="monospace" font-size="8" letter-spacing="1.6">PSIT KANPUR · INDIA</text>
 </svg>
